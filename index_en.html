@@ -190,12 +190,19 @@
             <h2>1. Information We Collect</h2>
             <p>We collect the following categories of personal information when you register for or use the Service:</p>
             <ul>
-                <li><strong>Account identifiers</strong>: Google account email address, display name</li>
-                <li><strong>Profile information</strong>: Nickname, profile photo, date of birth</li>
-                <li><strong>Contact information</strong>: Mobile phone number (optional)</li>
-                <li><strong>Usage data</strong>: Task records, mood entries, budget logs, and other content you create within the Service</li>
-                <li><strong>Device &amp; technical data</strong>: App version, operating system type/version, device model (collected solely for troubleshooting and service improvement)</li>
+                <li><strong>Required — at Google Sign-In</strong>: Email address, name (nickname), Google account profile photo URL, account identifier (UID)</li>
+                <li><strong>Required — at initial setup</strong>: Date of birth, country of residence, consent to this Privacy Policy</li>
+                <li><strong>Optional</strong>: Mobile phone number (including country code), changes to your nickname</li>
+                <li><strong>Users under 14</strong>: Name, age, and mobile phone number of a parent or legal guardian</li>
+                <li><strong>Cloud backup &amp; sync (Beta) users</strong>: To-do items, mood entries, and budget (ledger) records</li>
+                <li><strong>Generated while using the Service</strong>: Membership tier, tier request and review history, in-app notification history, account creation and update timestamps</li>
             </ul>
+            <p>
+                A profile photo you pick from your device gallery, as well as memos, alarms, timers, widgets,
+                display settings, and other records, are <strong>stored only on your device</strong> and are not
+                sent to our servers. Backup files you export are likewise saved on your device or shared only
+                to destinations you choose. The device model shown in the app's settings screen is not sent to us.
+            </p>
             <p>We do <strong>not</strong> sell, rent, or trade your personal information to any third party for commercial purposes.</p>
         </section>
 
@@ -204,9 +211,10 @@
             <h2>2. How We Use Your Information</h2>
             <p>We process your personal information for the following purposes only:</p>
             <ul>
-                <li><strong>User identification &amp; authentication</strong>: Verifying your identity when you sign in and use the Service</li>
-                <li><strong>Service delivery &amp; management</strong>: Operating core features (to-do lists, calendar, statistics, budget tracker, etc.), responding to support inquiries, and delivering service notices</li>
-                <li><strong>Service improvement</strong>: Diagnosing technical issues and improving app performance and features</li>
+                <li><strong>User identification &amp; authentication</strong>: Verifying your identity when you sign in with your Google account and managing your membership</li>
+                <li><strong>Age verification &amp; guardian consent</strong>: Determining whether a user is under 14 and confirming the consent of a parent or legal guardian</li>
+                <li><strong>Service delivery &amp; management</strong>: Operating core features, showing holidays and calendars for your country of residence, processing membership tier (Pro/Beta) requests, responding to support inquiries, and delivering service notices and in-app notifications</li>
+                <li><strong>Cloud backup &amp; sync (Beta)</strong>: Backing up and syncing your records across devices when a Beta-tier user enables the feature</li>
                 <li><strong>Legal compliance</strong>: Complying with applicable laws and regulations</li>
             </ul>
             <p>
@@ -224,9 +232,20 @@
             </p>
             <ul>
                 <li>
-                    <strong>Standard retention period</strong>: Until you withdraw from the Service (account deletion).
-                    Upon account deletion, your authentication record in Firebase Authentication and all
-                    associated data stored in our database are <strong>deleted immediately and irrecoverably</strong>.
+                    <strong>Account and guardian information</strong>: Until you withdraw from the Service (account deletion).
+                </li>
+                <li>
+                    <strong>Cloud backup &amp; sync data</strong>: Until you delete your account or delete the data yourself.
+                </li>
+                <li>
+                    <strong>Information stored only on your device</strong>: Until you delete it in the app or uninstall the app.
+                </li>
+                <li>
+                    <strong>Deletion on withdrawal</strong>: When you delete your account in the app, your Firebase
+                    Authentication account, profile, registered phone number, guardian consent record, and cloud
+                    backup data (to-do items, mood entries, ledger) are <strong>deleted immediately and irrecoverably</strong>,
+                    along with the profile photo stored on your device. Tier request history and in-app notification
+                    history are deleted by the operator without delay after the withdrawal is confirmed.
                 </li>
                 <li>
                     <strong>Legal hold exception</strong>: If an ongoing investigation or legal proceeding requires
@@ -319,14 +338,16 @@
         <section>
             <h2>7. Children's Privacy</h2>
             <p>
-                The Service is not directed to children under the age of 13. We do not knowingly collect
-                personal information from children under 13 without verified parental or legal guardian consent.
-                Users between 13 and 14 years of age may use the Service only with the documented consent
-                of a parent or legal guardian, as required during onboarding.
+                Users under the age of 14 may use the Service only with the consent of a parent or legal
+                guardian, in accordance with Article 22-2 of the Korean Personal Information Protection Act.
+                During onboarding, we collect the guardian's name, age, and mobile phone number solely to
+                confirm that consent, and the child may use the Service only after the operator has reviewed
+                and approved it.
             </p>
             <p>
-                If you believe we have inadvertently collected information from a child under 13 without
-                consent, please contact us immediately so we can delete it.
+                A parent or legal guardian may request access to, correction or deletion of, or withdrawal of
+                consent for the child's personal information. If you believe we have collected information from
+                a child without such consent, please contact us immediately so we can delete it.
             </p>
         </section>
 
@@ -356,6 +377,7 @@
         <hr>
 
         <p class="effective-date"><strong>Effective Date</strong>: May 15, 2026</p>
+        <p class="effective-date"><strong>Revised Date</strong>: November 29, 2026</p>
         <p class="effective-date" style="margin-top: 0.5rem; color: #888; font-size: 0.88rem;">
             This Privacy Policy is originally established in Korean. In the event of any conflict between
             the Korean version and any translated version, the Korean version shall prevail.
