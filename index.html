@@ -144,6 +144,7 @@
                 <li><strong>이용자 식별</strong>: Google 계정 로그인을 통한 본인 확인 및 회원 관리</li>
                 <li><strong>연령 확인 및 법정대리인 동의</strong>: 만 14세 미만 아동 여부 확인 및 법정대리인(보호자) 동의 확인</li>
                 <li><strong>서비스 제공 및 관리</strong>: 서비스의 원활한 운영, 거주 국가에 맞는 공휴일·달력 표시, 회원 등급(Pro·Beta) 신청 처리, 고객 문의 응대 및 공지사항·앱 내 알림 전달</li>
+                <li><strong>광고 제공</strong>: 무료 서비스 운영을 위한 배너 광고 표시, 광고 성과 측정 및 부정 클릭 방지 (자세한 내용은 제8조 참고)</li>
                 <li><strong>클라우드 백업·동기화(Beta)</strong>: Beta 등급 이용자가 기능을 사용하는 경우 기록 데이터의 백업 및 기기 간 동기화</li>
             </ul>
         </section>
@@ -158,6 +159,7 @@
                 <li><strong>만 14세 미만 이용자</strong>: 법정대리인(보호자)의 이름, 나이, 휴대폰번호</li>
                 <li><strong>클라우드 백업·동기화(Beta) 이용 시</strong>: 할 일, 기분 기록, 가계부 내역</li>
                 <li><strong>서비스 이용 과정에서 생성되는 정보</strong>: 회원 등급, 등급 신청 및 처리 내역, 앱 내 알림 내역, 가입·수정 일시</li>
+                <li><strong>광고 표시 시 자동 수집되는 정보</strong>: 광고 식별자(Android 광고 ID, iOS IDFA), 기기 정보(기기 모델, 운영체제 버전), IP 주소, 광고 노출·클릭 기록, 광고 동의 여부 (Google AdMob이 직접 수집하며, 본 서비스의 서버에는 저장되지 않습니다. 제8조 참고)</li>
             </ul>
             <p>
                 ※ 이용자가 기기 갤러리에서 선택한 프로필 사진과 메모, 알람, 타이머, 위젯, 화면 설정 등 그 밖의 기록은 <strong>이용자의 기기에만 저장</strong>되며 서버로 전송되지 않습니다. 백업 파일 내보내기 기능으로 만든 파일 역시 이용자의 기기에 저장되거나 이용자가 선택한 곳으로만 공유됩니다.
@@ -178,11 +180,12 @@
 
         <section>
             <h2>4. 개인정보의 제3자 제공 및 위탁</h2>
-            <p>본 서비스는 이용자의 개인정보를 제3자에게 제공하지 않으며, 원활한 서비스 제공을 위해 아래와 같이 개인정보 처리를 위탁하고 있습니다.</p>
+            <p>본 서비스는 이용자의 회원 정보를 제3자에게 제공하지 않으며, 원활한 서비스 제공을 위해 아래와 같이 개인정보 처리를 위탁하고 있습니다.</p>
             <ul>
                 <li><strong>위탁받는 자 (수탁자)</strong>: Google LLC (Firebase)</li>
                 <li><strong>위탁하는 업무의 내용</strong>: 사용자 인증(Google 로그인) 처리, 회원 정보 및 클라우드 백업 데이터 보관</li>
             </ul>
+            <p>다만 광고가 표시되는 이용자의 경우, 광고 표시 과정에서 광고 식별자 등 일부 정보가 광고 서비스 제공자인 Google LLC(AdMob)에 전송됩니다. 자세한 내용은 제8조에서 안내합니다.</p>
         </section>
 
         <section>
@@ -206,10 +209,47 @@
             </p>
         </section>
 
+        <section>
+            <h2>8. 광고 및 행태정보의 처리</h2>
+            <p>
+                ① 본 서비스는 무료 서비스 운영을 위해 앱 화면 하단(홈 화면, 할 일 목록 화면)에 배너 광고를 표시합니다. 광고는 <strong>비로그인 이용자와 일반 등급 회원</strong>에게만 표시되며, Pro·Beta·학생·관리자 등급 회원에게는 광고가 표시되지 않습니다.
+            </p>
+            <p>
+                ② 광고는 Google LLC의 광고 서비스인 <strong>Google AdMob</strong>을 통해 제공되며, 광고를 표시하는 과정에서 아래 정보가 이용자의 기기에서 Google로 자동 전송될 수 있습니다. 본 서비스는 이 정보를 직접 저장하지 않으며, 광고 식별자를 회원 정보(이메일, 이름 등)와 연결하지 않습니다.
+            </p>
+            <ul>
+                <li><strong>수집 항목</strong>: 광고 식별자(Android 광고 ID, iOS IDFA), 기기 정보(기기 모델, 운영체제 버전), IP 주소 및 이를 바탕으로 한 대략적인 위치, 광고 노출·클릭 기록, 광고 동의 여부</li>
+                <li><strong>수집 방법</strong>: 앱 실행 및 광고 표시 시 Google Mobile Ads SDK를 통해 자동 수집</li>
+                <li><strong>이용 목적</strong>: 광고 표시, 이용자의 관심사에 기반한 맞춤형 광고 제공, 광고 성과 측정, 부정 클릭 방지</li>
+                <li><strong>보유 기간</strong>: Google의 개인정보처리방침에서 정한 기간</li>
+            </ul>
+            <p>③ 광고 표시를 위해 아래와 같이 개인정보가 국외로 이전됩니다.</p>
+            <ul>
+                <li><strong>이전받는 자</strong>: Google LLC (문의: <a href="https://support.google.com/policies" target="_blank" rel="noopener">https://support.google.com/policies</a>)</li>
+                <li><strong>이전되는 국가</strong>: 미국 등 Google의 데이터센터가 있는 국가</li>
+                <li><strong>이전 일시 및 방법</strong>: 앱 이용 중 광고가 표시될 때마다 네트워크를 통해 전송</li>
+                <li><strong>이전 항목 및 목적</strong>: 제②항의 수집 항목 및 이용 목적과 같음</li>
+                <li><strong>보유 및 이용 기간</strong>: Google의 개인정보처리방침에서 정한 기간</li>
+                <li><strong>거부 방법 및 거부 시 불이익</strong>: 제④항의 방법으로 맞춤형 광고를 거부할 수 있습니다. 거부하더라도 앱의 모든 기능을 그대로 이용할 수 있으며, 관심사와 무관한 일반 광고가 표시될 수 있습니다.</li>
+            </ul>
+            <p>④ 이용자는 언제든지 아래 방법으로 맞춤형 광고를 거부하거나 광고 동의를 철회할 수 있습니다.</p>
+            <ul>
+                <li><strong>앱 내 설정</strong>: 유럽경제지역(EEA)·영국·스위스 이용자에게는 앱을 처음 실행할 때 광고 동의 화면이 표시되며, 이후 설정 → 「광고 개인정보 설정」에서 언제든지 동의 내용을 변경할 수 있습니다.</li>
+                <li><strong>Android</strong>: 기기 설정 → 개인정보 보호(또는 Google) → 광고에서 「광고 ID 삭제」 또는 「광고 맞춤설정 선택 해제」</li>
+                <li><strong>iOS</strong>: 앱을 처음 실행할 때 표시되는 추적 허용 요청에서 「앱에 추적 금지 요청」을 선택하거나, 설정 → 개인정보 보호 및 보안 → 추적에서 언제든지 변경</li>
+            </ul>
+            <p>
+                ⑤ 만 14세 미만 아동(학생 등급)에게는 광고를 표시하지 않습니다.
+            </p>
+            <p>
+                ⑥ Google의 개인정보 처리에 관한 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a> 및 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google이 파트너 앱의 정보를 사용하는 방식</a>에서 확인할 수 있습니다.
+            </p>
+        </section>
+
         <hr>
 
         <p class="effective-date"><strong>시행일자</strong>: 2026년 5월 15일</p>
-        <p class="effective-date"><strong>변경일자</strong>: 2026년 11월 29일</p>
+        <p class="effective-date"><strong>변경일자</strong>: 2026년 12월 2일</p>
     </main>
 </body>
 </html>
